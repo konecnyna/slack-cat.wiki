@@ -1,5 +1,7 @@
 ## Setup
 
+For more context see [slacks example](https://github.com/slackapi/template-slash-command-and-dialogs)
+
 #### Create a Slack app
 
 1. Create an app at api.slack.com/apps
