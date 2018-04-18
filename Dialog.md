@@ -1,6 +1,7 @@
-## Setup
 
 For more context see [slacks example](https://github.com/slackapi/template-slash-command-and-dialogs)
+
+## Setup
 
 #### Create a Slack app
 
