@@ -18,7 +18,7 @@ For more context see [slacks example](https://github.com/slackapi/template-slash
     * Either clone this repo and run `npm install`
     * Or visit https://glitch.com/edit/#!/remix/slack-slash-command-and-dialogs-blueprint
 1. Set the following environment variables to `config.json` (see [`config.json.sample`](https://github.com/konecnyna/slack-cat/blob/master/example/config.json.sample)):
-    * `SLACK_ACCESS_TOKEN`: Your app's `xoxp-` token (available on the Install App page)
+    * `SLACK_ACCESS_TOKEN`: Your app's `xoxp-` token (available on the Install App page after you have installed the app)
     * `PORT`: The port that you want to run the web server on
     * `SLACK_VERIFICATION_TOKEN`: Your app's Verification Token (available on the Basic Information page)
 1. If you're running the app locally:
