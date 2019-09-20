@@ -29,7 +29,7 @@ For more context see [slacks example](https://github.com/slackapi/template-slash
 1. Go back to the app settings and click on Slash Commands.
 1. Click the 'Create New Command' button and fill in the following:
     * Command: `/helpdesk`
-    * Request URL: Your ngrok or Glitch URL + /<post route you created under createRoutes>
+    * Request URL: Your ngrok or Glitch URL + `/<post route you created under createRoutes(app)>`
     * Short description: `Create a helpdesk ticket`
     * Usage hint: `[the problem you're having]`
 1. Set a `DIALOG_ID`
