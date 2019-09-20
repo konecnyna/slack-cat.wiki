@@ -34,7 +34,7 @@ For more context see [slacks example](https://github.com/slackapi/template-slash
     * Usage hint: `[the problem you're having]`
 1. Set a `DIALOG_ID`
 1. Pass the `DIALOG_ID` into the `showDialog()` call as the `callback_id` param
-1. Make sure overridden method dialogCallbackId() points to it
+1. Make sure overridden method `dialogCallbackId()` points to it
 1. Save and reinstall the app
 
 #### Enable Interactive Components
